@@ -1,27 +1,9 @@
-# Business Data Analysis — Introductory Python Notebook
+# Monthly sales in Python
 
-**Current artifact:** a short Jupyter notebook using a **five-month illustrative sales dataset defined in code**, not a sourced business dataset or production analytics pipeline.
+I used pandas and Matplotlib to plot five months of illustrative sales. Sales rose from $12,000 in January to $18,000 in May. April was the only decline, down $1,000 from March.
 
-## What is actually in the notebook
+[Open the Jupyter notebook](notebooks/analysis.ipynb) · [Check the monthly changes](analysis_overview.md)
 
-- Imports `pandas` and `matplotlib.pyplot`
-- Creates a small DataFrame with months January–May and sample sales figures
-- Displays the DataFrame
-- Plots a line chart of monthly sales
+The notebook defines the sample in its first code cell. Run both code cells in order with pandas and Matplotlib installed. The first displays the table and the second draws the line chart.
 
-[Inspect the notebook](notebooks/analysis.ipynb).
-
-## Scope and results
-
-This is an introductory visualization exercise, not an end-to-end analysis of real company data. No external CSV, cleaning pipeline, forecasting model, database, decision recommendations, or validated business findings are currently provided. The sample values are **illustrative**, so they should not be interpreted as measured sales.
-
-## Reuse
-
-Open `notebooks/analysis.ipynb` in a Jupyter-compatible environment with Python, pandas, and matplotlib installed. The data is embedded in the notebook; no external dataset is required.
-
-## Related learning
-
-- [Learning and skills — verified wording](skills-and-learning.md)
-- [Cisco Networking Academy course completion evidence](certificates/CCNA-_Introduction_to_Networks_certificate.pdf) (**not** official CCNA certification)
-
-**Status:** Simple working example; richer analysis using a documented dataset is future work.
+For a larger example with a public dataset and model evaluation, see [Customer Retention Analytics](https://github.com/Ramez-Khalil/bi-analytics-dashboard).
